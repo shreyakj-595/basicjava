@@ -8,7 +8,7 @@ public class GetFactorial {
 		int prod=1;
 		for(int i=1;i<=num;i++)
 			prod=prod*i;
-		System.out.println("prod"+prod);
+		System.out.println("prod:"+prod);
 	}
 
 }
